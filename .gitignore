@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment secrets
+.env
+.env.local
+.env.*.local
+
+# Android signing secrets — NEVER commit!
+release-keystore.jks
+*.jks
+*.keystore
+keystore.properties
+android/keystore.properties
+android/app/release-keystore.jks
+KEYSTORE_BACKUP.txt
+
+# Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,15 @@
+{
+  "appId": "com.momen.meats",
+  "appName": "مؤمن للحوم",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#8B1E24",
+      "overlaysWebView": false
+    }
+  }
+}

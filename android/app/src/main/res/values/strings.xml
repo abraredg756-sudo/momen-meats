@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مؤمن للحوم</string>
+    <string name="title_activity_main">مؤمن للحوم</string>
+    <string name="package_name">com.momen.meats</string>
+    <string name="custom_url_scheme">com.momen.meats</string>
+</resources>
